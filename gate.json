@@ -225,5 +225,6 @@
     "fill": "#8E3FC0",
     "ink": "#FFFFFF",
     "inkOnLight": "#8E3FC0"
-  }
+  },
+  "iconOptics": "https://raw.githubusercontent.com/romazeus/noy-hasade-status/main/media/icon-optics-66ff5a37.json"
 }
