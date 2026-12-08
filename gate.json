@@ -223,7 +223,7 @@
     {
       "id": "served_icon_optics",
       "salt": "served-icon-optics-1",
-      "share": 0,
+      "share": 100,
       "on": true,
       "startedAt": "2026-12-04",
       "users": [
