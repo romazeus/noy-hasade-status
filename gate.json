@@ -211,7 +211,7 @@
     {
       "id": "duo_bar_region",
       "salt": "duo-bar-region-1",
-      "share": 0,
+      "share": 100,
       "on": true,
       "startedAt": "2026-11-25",
       "users": [
