@@ -100,6 +100,8 @@
     "אתם לא מוכנים למה שהכנו לכם! 🤩🍒"
   ],
   "giftCardsTestFlight": true,
+  "giftCardWallet": true,
+  "giftCardGooglePayAndroid": true,
   "experiments": [
     {
       "id": "deal_tag_t",
