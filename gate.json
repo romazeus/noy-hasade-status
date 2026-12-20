@@ -234,6 +234,13 @@
         "f08a7d4bfc014649848ad402b4d6dea6e336338e601e93c49bd9b894d2cd72d4",
         "04fbf654852bf3c93e71d266dfd45cf907e9392777f94c2f60f50b19a43cf329"
       ]
+    },
+    {
+      "id": "gift_flow_v2_t",
+      "salt": "gift-flow-v2-t-1",
+      "share": 100,
+      "on": true,
+      "startedAt": "2026-12-20"
     }
   ],
   "giftStyle": {
