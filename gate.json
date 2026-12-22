@@ -104,6 +104,13 @@
   "giftCardGooglePayAndroid": true,
   "experiments": [
     {
+      "id": "gift_receive_t",
+      "salt": "gift-receive-t-1",
+      "share": 100,
+      "on": true,
+      "startedAt": "2026-12-22"
+    },
+    {
       "id": "deal_tag_t",
       "salt": "deal-tag-t-1",
       "share": 100,
