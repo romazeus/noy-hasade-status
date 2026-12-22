@@ -242,7 +242,9 @@
       "on": true,
       "startedAt": "2026-12-20"
     },
-    { "id": "gift_flow_web_t", "salt": "gift-flow-web-t-1", "share": 0, "on": true, "startedAt": "2026-12-22", "users": ["fea6456796f53b1ca970c9709fbb12b3535597f22f18bbb8263dfdeca4d92162"] }
+    { "id": "gift_flow_web_t", "salt": "gift-flow-web-t-1", "share": 0, "on": true, "startedAt": "2026-12-22", "users": ["fea6456796f53b1ca970c9709fbb12b3535597f22f18bbb8263dfdeca4d92162"] },
+    { "id": "gift_flow_v2_droid", "salt": "gift-flow-v2-droid-1", "share": 0, "on": true, "startedAt": "2026-12-22", "users": ["fea6456796f53b1ca970c9709fbb12b3535597f22f18bbb8263dfdeca4d92162"] },
+    { "id": "gift_light_droid", "salt": "gift-light-droid-1", "share": 0, "on": true, "startedAt": "2026-12-22", "users": ["fea6456796f53b1ca970c9709fbb12b3535597f22f18bbb8263dfdeca4d92162"] }
   ],
   "giftStyle": {
     "fill": "#8E3FC0",
